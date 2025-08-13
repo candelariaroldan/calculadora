@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="./js/operaciones.js"></script>
+    <script src="./js/display.js"></script>
+    <script src="./js/script.js" defer></script>
+    <title>Calculadora Rosa</title>
+</head>
+
+<body>
+    <!-- calculadora con operaciones básicas -->
+    <div class="calculadora">
+        <!-- pantalla -->
+        <div class="display">
+            <div class="valor-anterior" id="valor-anterior"></div>
+            <div class="valor-actual" id="valor-actual"></div>
+        </div>
+
+        <!-- teclado -->
+        <div class="teclado">   
+            <!-- Fila 1 -->
+            <button id="borrarTodo">clr</button>
+            <button id="borrar">DEL</button>
+            <button class="operador">%</button>
+            <button class="operador">/</button>
+
+            <!-- Fila 2 -->
+            <button class="numero">7</button>
+            <button class="numero">8</button>
+            <button class="numero">9</button>
+            <button class="operador">*</button>
+
+            <!-- Fila 3 -->
+            <button class="numero">4</button>
+            <button class="numero">5</button>
+            <button class="numero">6</button>
+            <button class="operador">-</button>
+
+            <!-- Fila 4 -->
+            <button class="numero">1</button>
+            <button class="numero">2</button>
+            <button class="numero">3</button>
+            <button class="operador">+</button>
+
+            <!-- Fila 5 -->
+            <button class="numero">.</button>
+            <button class="numero">0</button>
+            <button class="btn-2-filas" id="igual">=</button>
+        </div>
+    </div>
+</body>
+</html>
